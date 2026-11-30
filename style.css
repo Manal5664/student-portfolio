@@ -1,17 +1,19 @@
-body{
-    font-family: 'Times New Roman', Times, serif;
+
+body {
+    font-family: Arial;
     text-align: center;
-    background-color: aqua;
+    background-color: lightblue;
     padding: 50px;
 }
-h1{
-    color:darkblue ;
 
+h1 {
+    color: darkblue;
 }
-button{
+
+button {
     padding: 12px 25px;
-    background-color: blueviolet;
-    color: beige;
+    background-color: blue;
+    color: white;
     border: none;
     cursor: pointer;
 }
