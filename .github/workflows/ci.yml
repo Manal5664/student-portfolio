@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 name: My First CI
 
@@ -29,3 +30,36 @@ jobs:
 
       - name: Success Message
         run: echo "All tests passed!"
+=======
+name: My First CI
+
+
+on:
+push:
+branches:
+- main
+
+
+jobs:
+test:
+runs-on: ubuntu-latest
+steps:
+-name: get-code
+uses: action/checout@v4
+
+-name: Get HTML
+run: test -f index.html
+
+-name: Get CSS
+run: test -f style.css
+
+-name: Get JavaScript
+run: test -f script.js
+
+
+-name: Test JavaScript Syntax
+run: node --check script.css
+
+-name: Success Message
+run: echo "All test Passed"
+>>>>>>> e17381fb58a3018d65d7170666e33256a2026c93
